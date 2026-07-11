@@ -16,11 +16,10 @@ export interface VoiceActivityConfig {
 
 const DEFAULT_ICE_SERVERS: IceServers = [
   { urls: 'stun:stun.l.google.com:19302' },
-  // Замените на свои TURN-креды (Metered.ca free tier / свой coturn)
   {
     urls: ['turn:standard.relay.metered.ca:80', 'turn:standard.relay.metered.ca:443'],
-    username: 'REPLACE_ME',
-    credential: 'REPLACE_ME',
+    username: 'c381b92a59f43da643a6637b',
+    credential: 'Ao0y7LEY+P0Xjoa3',
   },
 ];
 
